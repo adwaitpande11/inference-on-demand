@@ -210,9 +210,11 @@ Update the relevant diagram in the same commit as any code change.
 ---
 
 ## Documentation & Writing Conventions
-
 - **Non-retroactive & self-standing:** Write documentation and architecture specifications in a neutral, self-contained, and forward-looking manner describing the current system state. Avoid retroactive commentary, historical comparisons, or changelog-style narratives explaining previous designs or why past approaches were removed.
 - **Single source of truth:** Specifications and guides must be directly actionable as standalone references without requiring historical context.
+- **Neutral tone:** Describe what the system does and how it is built. Avoid marketing language, second-person address, and comparative claims against managed services unless a clear technical distinction exists that a user might confuse.
+- **Technical terms only when sound:** Use precise technical terms only when they are technically accurate. Do not use jargon for rhetorical effect.
+- **No value prescription:** Do not claim the project is "for learning," "commercially viable," or "better than" alternatives. State facts; let the reader draw conclusions.
 
 ---
 

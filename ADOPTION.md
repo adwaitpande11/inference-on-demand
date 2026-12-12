@@ -1,13 +1,8 @@
 # Adoption Guide
-
-This guide walks you through setting up `inference-on-demand` on AWS.
-
-Everything in this guide is a **one-time setup**. Once complete, your day-to-day usage is just clicking Start and Stop in the control plane UI or widget.
-
+This guide walks through setting up `inference-on-demand` on AWS.
+Everything in this guide is a **one-time setup**. Once complete, day-to-day usage is clicking Start and Stop in the control plane UI or widget.
 Each stage builds on a working version of the one before it — infra first, then the AMI in isolation, then a manually launched instance, then the API layer, then the full loop via curl, then the UI/widget. This keeps failures isolated to a single layer at a time instead of debugging everything at once.
-
-Values you'll need (AMI IDs, security group IDs, API URLs) are fetched from the AWS console at the exact point you need them, rather than asked to be noted down in advance.
-
+Values such as AMI IDs, security group IDs, and API URLs are fetched from the AWS console at the exact point they are needed, rather than noted down in advance.
 > **Using a different cloud provider?** The setup steps for your provider will differ. Follow the same stages but refer to `architecture/provider-architecture.md` for guidance.
 
 ---
